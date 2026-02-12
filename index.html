@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Valentine’s Day ❤️</title>
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="theme-color" content="#ff4d6d" />
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <p class="badge" id="secretBadge">💌 A tiny website made for Opal</p>
+      <h1>Happy Valentine’s Day, <span id="herName">Opal</span> ❤️</h1>
+
+      <p class="subtitle" id="subtitle">
+        Not a big speech — just a small, sweet note to say I’m really enjoying this.
+      </p>
+
+      <div class="cta-row">
+        <button class="btn primary" id="openLetter">Open your note 💖</button>
+        <a class="btn" id="spotifyBtn" href="#" target="_blank" rel="noreferrer">Play our vibe 🎶</a>
+        <button class="btn" id="futurePlans">Future Plans 🛠️</button>
+        <button class="btn" id="surprise">Tap for a surprise ✨</button>
+      </div>
+
+      <div class="toggle-row">
+        <div class="toggle-wrap" role="group" aria-label="Personality Mode Toggle">
+          <span class="toggle-label" id="modeLabelLeft">Normal</span>
+          <button class="toggle" id="modeToggle" aria-pressed="false">
+            <span class="knob" aria-hidden="true"></span>
+          </button>
+          <span class="toggle-label" id="modeLabelRight">Flirty</span>
+        </div>
+        <p class="toggle-hint" id="modeHint">Mode: Normal</p>
+      </div>
+    </header>
+
+    <!-- Our Journey -->
+    <section class="journey card-wide">
+      <div class="journey-head">
+        <h2>🗺️ Our Journey</h2>
+        <p class="muted" id="sinceText">
+          Time since we first started talking: <span class="since" id="sinceTimer">—</span>
+        </p>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <!-- populated in HTML for simplicity -->
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">22/06/2025</div>
+            <div class="tl-venue">Roadies Koffee Houz, Kharghar</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">09/07/2025</div>
+            <div class="tl-venue">KOA, Vashi</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">22/11/2025</div>
+            <div class="tl-venue">Kolad</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">02/12/2025</div>
+            <div class="tl-venue">Home, Kamothe</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">13/12/2025</div>
+            <div class="tl-venue">Marine Drive</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">22/12/2025</div>
+            <div class="tl-venue">Movie Date at Nexus Mall</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">24/12/2025</div>
+            <div class="tl-venue">Christmas Eve, Bandra</div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">18/01/2026</div>
+            <div class="tl-venue">Xperia Mall, Dombivli</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards">
+      <!-- Our Words / Slang -->
+      <article class="card">
+        <h2>🗣️ Our Words / Slang</h2>
+        <p class="muted">The little things that make us… us 😄</p>
+        <div class="chips" id="chips">
+          <span class="chip">The Heart wants what it wants</span>
+          <span class="chip">Crisp part of the Masala Dosa</span>
+          <span class="chip">5’2” Baddie Gundi</span>
+          <span class="chip">Chopping main kar duga</span>
+          <span class="chip">7 AM Girl and 3 AM Guy</span>
+          <span class="chip">Copy Paste</span>
+          <span class="chip">Daal Khichdi</span>
+          <span class="chip">Don’t be shy around me</span>
+          <span class="chip">Yapping</span>
+          <span class="chip">Stupid Talks</span>
+          <span class="chip">12 Kids</span>
+          <span class="chip">Dream Subscription</span>
+          <span class="chip">Nimbu Soda</span>
+        </div>
+      </article>
+
+      <!-- Tiny compliment generator -->
+      <article class="card">
+        <h2>🧠 Tiny Compliment Generator</h2>
+        <p class="muted">Press for a small confidence boost.</p>
+        <button class="btn primary" id="loveButton">Give me one 💬</button>
+        <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <!-- Question -->
+    <section class="final">
+      <h2>One question…</h2>
+      <p class="muted" id="questionText">Want to be my Valentine (low-pressure edition)? 😄</p>
+      <div class="cta-row">
+        <button class="btn primary" id="yesBtn">Yes 🙂</button>
+        <button class="btn danger" id="noBtn">Not yet 🙃</button>
+      </div>
+      <p class="result" id="result"></p>
+    </section>
+
+    <!-- End Credits -->
+    <section class="credits">
+      <h2>🎬 End Credits</h2>
+      <div class="credits-grid">
+        <div class="credits-row"><span>Directed by:</span> <b>Sid</b></div>
+        <div class="credits-row"><span>Starring:</span> <b>Opal</b></div>
+        <div class="credits-row"><span>Genre:</span> <b>Soft Launch Romance</b></div>
+        <div class="credits-row"><span>Status:</span> <b id="creditsStatus">Ongoing 😌</b></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made by <span id="yourName">Sid</span> 🍓</p>
+    </footer>
+  </main>
+
+  <!-- Note Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="x" id="closeModal" aria-label="Close note">✕</button>
+      <h2 id="letterTitle">A little note 💌</h2>
+      <p id="letterBody"></p>
+    </div>
+  </div>
+
+  <!-- Easter Egg: Secret Rating Popup -->
+  <div class="modal" id="ratingModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="ratingTitle">
+      <button class="x" id="closeRating" aria-label="Close rating popup">✕</button>
+      <h2 id="ratingTitle">Secret unlocked 🔓</h2>
+      <p class="muted" style="margin-top:-4px;">Time for your official Valentine review.</p>
+      <p id="ratingPrompt" style="margin-top:10px;">
+        How is <b>Sid</b> doing in the Valentine department so far?<br/>
+        And does he deserve a special Valentine’s gift from you? 👀✨
+      </p>
+
+      <div class="rating-grid" id="ratingGrid"></div>
+
+      <div class="claim-wrap" id="claimWrap" style="display:none;">
+        <button class="btn primary" id="claimBtn">Claim Your Reward: One Free Hug Coupon</button>
+        <p class="muted" id="claimText" style="margin-top:10px;"></p>
+      </div>
+
+      <p class="result" id="ratingResult" style="text-align:left;"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
